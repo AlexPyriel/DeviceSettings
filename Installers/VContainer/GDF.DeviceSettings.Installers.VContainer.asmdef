@@ -1,0 +1,19 @@
+{
+    "name": "GDF.DeviceSettings.Installers.VContainer",
+    "rootNamespace": "GDF.DeviceSettings.Installers.VContainer",
+    "references": [
+        "GDF.DeviceSettings",
+        "VContainer"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [ "DEVICE_SETTINGS_VCONTAINER" ],
+    "versionDefines": [
+        { "name": "jp.hadashikick.vcontainer", "expression": "", "define": "DEVICE_SETTINGS_VCONTAINER" }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,24 @@
+{
+    "name": "GDF.DeviceSettings.Tests.Audio",
+    "rootNamespace": "",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "GDF.DeviceSettings",
+        "GDF.DeviceSettings.Audio",
+        "GDF.Audio",
+        "GDF.LocalDataStorage",
+        "UniTask"
+    ],
+    "includePlatforms": [ "Editor" ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [ "nunit.framework.dll", "Newtonsoft.Json.dll" ],
+    "autoReferenced": false,
+    "defineConstraints": [ "UNITY_INCLUDE_TESTS", "DEVICE_SETTINGS_AUDIO" ],
+    "versionDefines": [
+        { "name": "com.gdf.audio", "expression": "5.0.0", "define": "DEVICE_SETTINGS_AUDIO" }
+    ],
+    "noEngineReferences": false
+}

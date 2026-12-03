@@ -1,0 +1,26 @@
+{
+  "name": "com.gdf.device-settings",
+  "version": "1.0.0",
+  "displayName": "GDF Device Settings",
+  "description": "Typed device settings for Unity kept in com.gdf.local-data-storage: standard ones (volumes, vibration, 30/60 fps, text size, high contrast, reduce motion) and the game's own declared the same way, a frame-rate applier, vibration, an audio settings store for com.gdf.audio, and UGUI components that follow the settings.",
+  "unity": "6000.0",
+  "author": {
+    "name": "GDF"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AlexPyriel/DeviceSettings.git"
+  },
+  "dependencies": {
+    "com.cysharp.unitask": "2.5.0",
+    "com.gdf.local-data-storage": "6.0.0",
+    "com.unity.ugui": "2.0.0"
+  },
+  "keywords": [
+    "settings",
+    "accessibility",
+    "options",
+    "preferences",
+    "mobile"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+    "name": "GDF.DeviceSettings.Components",
+    "rootNamespace": "GDF.DeviceSettings.Components",
+    "references": [
+        "GDF.DeviceSettings",
+        "VContainer",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [ "DEVICE_SETTINGS_VCONTAINER" ],
+    "versionDefines": [
+        { "name": "jp.hadashikick.vcontainer", "expression": "", "define": "DEVICE_SETTINGS_VCONTAINER" }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,16 @@
+{
+    "name": "GDF.DeviceSettings.Editor",
+    "rootNamespace": "GDF.DeviceSettings.Editor",
+    "references": [
+        "GDF.DeviceSettings"
+    ],
+    "includePlatforms": [ "Editor" ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

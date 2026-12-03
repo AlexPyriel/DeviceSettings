@@ -1,0 +1,25 @@
+{
+    "name": "GDF.DeviceSettings.Tests.Components",
+    "rootNamespace": "",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "GDF.DeviceSettings",
+        "GDF.DeviceSettings.Components",
+        "GDF.LocalDataStorage",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "UniTask"
+    ],
+    "includePlatforms": [ "Editor" ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [ "nunit.framework.dll", "Newtonsoft.Json.dll" ],
+    "autoReferenced": false,
+    "defineConstraints": [ "UNITY_INCLUDE_TESTS", "DEVICE_SETTINGS_VCONTAINER" ],
+    "versionDefines": [
+        { "name": "jp.hadashikick.vcontainer", "expression": "", "define": "DEVICE_SETTINGS_VCONTAINER" }
+    ],
+    "noEngineReferences": false
+}
